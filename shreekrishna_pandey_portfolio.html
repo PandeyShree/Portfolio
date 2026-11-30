@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b12">
+<meta name="description" content="Shreekrishna Pandey — learner, web developer and idea specialist. Exploring technology and building useful digital experiences.">
+<title>Shreekrishna Pandey | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b12;--surface:#101722;--surface2:#151f2d;--text:#f4f7fb;--muted:#a0adbd;--line:rgba(255,255,255,.1);--lime:#b7ff72;--cyan:#75e5ee;--purple:#a99aff;--max:1160px;--shadow:0 24px 80px rgba(0,0,0,.35)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 78% 5%,rgba(117,229,238,.09),transparent 27%),radial-gradient(ellipse at 8% 35%,rgba(169,154,255,.07),transparent 25%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.muted{color:var(--muted)}.accent{color:var(--lime)}.eyebrow{color:var(--lime);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.section{padding:105px 0;border-top:1px solid var(--line);position:relative}.section-title{font:600 clamp(34px,5vw,53px)/1.1 "Space Grotesk";letter-spacing:-2.4px;margin:10px 0 15px}.section-intro{max-width:650px;color:var(--muted);margin:0 0 42px}.welcome-screen{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:22px;background:radial-gradient(ellipse at 50% 35%,rgba(117,229,238,.14),transparent 38%),rgba(5,8,14,.98);transition:opacity .55s ease,visibility .55s ease}
+.welcome-screen.closed{opacity:0;visibility:hidden;pointer-events:none}
+.welcome-card{width:min(680px,100%);padding:clamp(28px,6vw,60px);border:1px solid rgba(183,255,114,.24);border-radius:25px;background:linear-gradient(145deg,rgba(21,31,45,.97),rgba(9,14,23,.98));box-shadow:0 30px 100px rgba(0,0,0,.55);text-align:center}
+.welcome-mark{width:72px;height:72px;margin:0 auto 26px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,var(--lime),#69c6a2);color:#09110d;font:700 21px "Space Grotesk";box-shadow:0 0 45px rgba(183,255,114,.2)}
+.welcome-card h1{font:600 clamp(42px,8vw,68px)/1.04 "Space Grotesk";letter-spacing:-3px;margin:17px 0}
+.welcome-card h1 span{color:var(--lime)}
+.welcome-card p{max-width:510px;margin:0 auto 27px;color:var(--muted);font-size:14px}
+.welcome-foot{margin-top:25px;color:#7f8b9b;font-size:9px;letter-spacing:2.5px}
+.topbar{position:fixed;inset:0 0 auto;z-index:30;background:rgba(8,11,18,.77);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-family:"Space Grotesk";font-weight:700}.brandmark{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,var(--lime),#69c6a2);color:#0a1110;font-size:13px;box-shadow:0 0 28px rgba(183,255,114,.16)}.brandtext{font-size:14px;line-height:1.15}.brandtext small{display:block;color:var(--muted);font:500 10px "DM Sans";letter-spacing:1.2px;text-transform:uppercase;margin-top:4px}.navlinks{display:flex;align-items:center;gap:25px;font-size:12px;color:#c3ccd8}.navlinks a:hover{color:var(--lime)}.nav-cta{padding:10px 15px;border:1px solid rgba(183,255,114,.4);border-radius:9px;color:var(--lime)}.menu{display:none;border:1px solid var(--line);background:var(--surface);color:white;padding:8px 12px;border-radius:9px}
+.hero{min-height:790px;padding:150px 0 95px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:35px}.status{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(183,255,114,.25);background:rgba(183,255,114,.06);color:#d9ffc0;padding:8px 12px;border-radius:100px;font-size:11px}.pulse{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px rgba(183,255,114,.12)}h1{font:600 clamp(51px,7.1vw,88px)/.99 "Space Grotesk";letter-spacing:-5px;margin:25px 0 22px}.hero h1 .line2{color:var(--lime)}.hero-copy{font-size:16px;color:var(--muted);max-width:600px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border-radius:10px;font-size:12px;font-weight:700;border:1px solid var(--line);transition:.22s}.btn:hover{transform:translateY(-3px)}.btn-main{background:var(--lime);color:#10150d;border-color:var(--lime)}.btn-ghost:hover{border-color:var(--lime);color:var(--lime)}.hero-meta{display:flex;gap:22px;flex-wrap:wrap;color:#8391a2;font-size:11px}.hero-meta b{color:#eaf1f7;font-weight:600}
+.scene-wrap{height:480px;display:grid;place-items:center;perspective:950px;position:relative}.scene-glow{position:absolute;width:330px;height:330px;border-radius:50%;background:rgba(117,229,238,.11);filter:blur(65px)}.scene{width:300px;height:300px;position:relative;transform-style:preserve-3d;animation:float 7s ease-in-out infinite;transform:rotateX(-17deg) rotateY(-28deg)}@keyframes float{0%,100%{transform:translateY(0) rotateX(-17deg) rotateY(-28deg)}50%{transform:translateY(-17px) rotateX(-12deg) rotateY(8deg)}}.cube{position:absolute;width:190px;height:190px;top:55px;left:55px;transform-style:preserve-3d}.face{position:absolute;width:190px;height:190px;border:1px solid rgba(183,255,114,.6);background:linear-gradient(145deg,rgba(183,255,114,.16),rgba(117,229,238,.04));box-shadow:inset 0 0 35px rgba(117,229,238,.08);backdrop-filter:blur(3px)}.front{transform:translateZ(95px)}.back{transform:rotateY(180deg) translateZ(95px)}.right{transform:rotateY(90deg) translateZ(95px)}.left{transform:rotateY(-90deg) translateZ(95px)}.top{transform:rotateX(90deg) translateZ(95px)}.bottom{transform:rotateX(-90deg) translateZ(95px)}.face{display:grid;place-items:center;text-align:center}.face-label{font:700 17px/1.25 "Space Grotesk";letter-spacing:1px;color:var(--lime);text-shadow:0 0 18px rgba(183,255,114,.45)}.cube-core{position:absolute;inset:0;display:grid;place-items:center;transform:translateZ(96px);font:700 50px "Space Grotesk";color:var(--lime);text-shadow:0 0 35px rgba(183,255,114,.6)}.ring{position:absolute;width:340px;height:340px;border:1px solid rgba(117,229,238,.25);border-radius:50%;transform:rotateX(70deg) rotateY(-15deg)}.ring.r2{width:390px;height:390px;border-color:rgba(169,154,255,.22);transform:rotateX(75deg) rotateY(45deg)}.float-label{position:absolute;padding:10px 13px;background:rgba(16,23,34,.88);border:1px solid var(--line);border-radius:10px;font-size:11px;color:#dce5ef;box-shadow:var(--shadow)}.label-one{top:65px;right:0}.label-two{bottom:70px;left:0}.label-three{bottom:25px;right:25px;color:var(--lime)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{background:linear-gradient(145deg,rgba(21,31,45,.9),rgba(13,19,29,.9));border:1px solid var(--line);border-radius:17px;padding:27px;box-shadow:0 15px 45px rgba(0,0,0,.12)}.card h3{font:600 20px "Space Grotesk";margin:0 0 12px}.card p{font-size:13px;color:var(--muted);margin:0}.card-icon{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(183,255,114,.1);color:var(--lime);font-size:19px;margin-bottom:20px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.stat{background:var(--surface);border:1px solid var(--line);padding:17px;border-radius:13px}.stat strong{font:600 25px "Space Grotesk";display:block;color:var(--lime)}.stat span{font-size:10px;color:var(--muted)}
+.pill-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.pill{border:1px solid var(--line);padding:7px 11px;border-radius:100px;font-size:10px;color:#c4ceda}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{padding:23px;border-left:2px solid rgba(183,255,114,.5);background:rgba(16,23,34,.65);border-radius:0 14px 14px 0}.step small{color:var(--lime);font-size:10px;letter-spacing:1px;text-transform:uppercase}.step h3{font:600 17px "Space Grotesk";margin:9px 0}.step p{font-size:12px;color:var(--muted);margin:0}
+.skillgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.skill{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;transition:.2s}.skill:hover{border-color:rgba(183,255,114,.45);transform:translateY(-3px)}.skill strong{display:block;font:600 14px "Space Grotesk";margin:9px 0 3px}.skill p{font-size:11px;color:var(--muted);margin:0}.skill .symbol{font-size:20px;color:var(--lime)}
+.idea-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.idea{min-height:220px;position:relative;overflow:hidden}.idea:after{content:"";position:absolute;width:140px;height:140px;border:1px solid rgba(183,255,114,.2);border-radius:50%;right:-55px;bottom:-65px;box-shadow:0 0 0 18px rgba(183,255,114,.025),0 0 0 38px rgba(183,255,114,.02)}.idea .number{font:600 12px "Space Grotesk";color:var(--lime)}.idea h3{margin:25px 0 9px}.idea p{max-width:300px}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.project{overflow:hidden;padding:0}.project-art{height:155px;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,rgba(183,255,114,.15),transparent 55%),linear-gradient(135deg,#182a2b,#141a2a);border-bottom:1px solid var(--line);position:relative}.project-art:before{content:"";width:85px;height:85px;border:1px solid rgba(183,255,114,.65);transform:rotate(45deg);box-shadow:0 0 35px rgba(183,255,114,.12)}.project-art span{position:absolute;font:600 11px "Space Grotesk";color:var(--lime);letter-spacing:2px}.project-body{padding:21px}.project-body h3{margin:0 0 8px}.project-body p{font-size:12px;color:var(--muted);min-height:58px}.project-note{font-size:10px;color:#8592a2;margin-top:12px}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.service{padding:25px}.service h3{font-size:17px}.service p{font-size:12px}
+.contact-grid{display:grid;grid-template-columns:1fr .85fr;gap:35px;align-items:start}.contact-copy h2{font:600 clamp(39px,5vw,60px)/1.04 "Space Grotesk";letter-spacing:-3px;margin:12px 0 20px}.contact-copy p{color:var(--muted);max-width:490px}.contact-box{background:var(--surface);border:1px solid var(--line);padding:25px;border-radius:17px}.contact-item{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;font-size:12px}.contact-item:last-child{border:0}.contact-item span{color:var(--muted);text-align:right;overflow-wrap:anywhere}
+.message-panel{grid-column:1/-1;background:linear-gradient(145deg,rgba(21,31,45,.95),rgba(13,19,29,.95));border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,34px);margin-top:6px}
+.message-panel h3{font:600 27px "Space Grotesk";margin:8px 0}
+.message-panel>p{font-size:13px;max-width:680px}
+#messageForm{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:22px}
+#messageForm label{font-size:11px;color:#cbd5df;align-self:end}
+#messageForm input,#messageForm textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:#0a1019;color:var(--text);padding:13px;font:13px "DM Sans";outline:none}
+#messageForm input:focus,#messageForm textarea:focus{border-color:rgba(183,255,114,.65);box-shadow:0 0 0 3px rgba(183,255,114,.07)}
+#messageForm textarea{grid-column:1/-1;resize:vertical}
+#messageForm label[for="messageBody"]{grid-column:1/-1}
+#messageForm button{grid-column:1/-1;justify-self:start;cursor:pointer}
+.form-note{grid-column:1/-1;color:#8592a2;font-size:10px;margin:2px 0 0}
+footer{border-top:1px solid var(--line);padding:26px 0;color:#7f8b9b;font-size:11px}footer .wrap{display:flex;justify-content:space-between;gap:15px}.backtop{position:fixed;right:20px;bottom:20px;width:43px;height:43px;border-radius:13px;background:var(--lime);color:#10150d;display:grid;place-items:center;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.3);z-index:20;opacity:0;pointer-events:none;transition:.2s}.backtop.show{opacity:1;pointer-events:auto}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:135px}.scene-wrap{height:410px}.timeline{grid-template-columns:1fr}.skillgrid{grid-template-columns:repeat(3,1fr)}.idea-grid,.project-grid,.services{grid-template-columns:1fr 1fr}.contact-grid{grid-template-columns:1fr}.navlinks{gap:13px}}
+@media(max-width:620px){.wrap{width:calc(100% - 32px)}nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 22px;background:#0d131d;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.nav-cta{text-align:center}.hero{padding:120px 0 65px;min-height:auto}h1{font-size:clamp(48px,14vw,68px);letter-spacing:-3.8px}.hero-copy{font-size:14px}.scene-wrap{height:360px;transform:scale(.9)}.section{padding:75px 0}.grid2,.idea-grid,.project-grid,.services{grid-template-columns:1fr}.skillgrid{grid-template-columns:repeat(2,1fr)}.stats{gap:7px}.stat{padding:12px 9px}.stat strong{font-size:20px}.contact-copy h2{letter-spacing:-2px}#messageForm{grid-template-columns:1fr}#messageForm textarea,#messageForm label[for="messageBody"],#messageForm button,.form-note{grid-column:1}footer .wrap{display:block}footer .wrap span{display:block;margin-top:6px}.float-label{font-size:9px}.label-one{right:-4px}.label-two{left:-6px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="welcome-screen" id="welcomeScreen" role="dialog" aria-modal="true" aria-labelledby="welcomeTitle">
+  <div class="welcome-card">
+    <div class="welcome-mark">SKP</div>
+    <div class="eyebrow">WELCOME TO MY DIGITAL SPACE</div>
+    <h1 id="welcomeTitle">Here is<br><span>Shreekrishna Pandey.</span></h1>
+    <p>An aspiring web developer, technology enthusiast, idea-driven entrepreneur, and SEO learner. Explore my work, discover my ideas, or send me a message.</p>
+    <button class="btn btn-main" id="enterSite">Explore my portfolio <span aria-hidden="true">↗</span></button>
+    <div class="welcome-foot">LEARN · BUILD · THINK BIG</div>
+  </div>
+</div>
+<header class="topbar"><div class="wrap"><nav>
+<a class="brand" href="#home" aria-label="Shreekrishna Pandey portfolio home"><span class="brandmark">SKP</span><span class="brandtext">SHREEKRISHNA PANDEY<small>Personal portfolio</small></span></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#ideas">Ideas</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact ↗</a></div>
+<button class="menu" id="menu" aria-label="Open navigation">Menu</button>
+</nav></div></header>
+<main>
+<section class="wrap hero" id="home">
+<div>
+<div class="status"><i class="pulse"></i> Learning every day · Open to opportunities</div>
+<h1>Hello, I'm<br><span class="line2">Shreekrishna</span><br>Pandey<span class="accent">.</span></h1>
+<p class="hero-copy">A 12th-class pass-out student, new learner, aspiring web developer, and idea specialist. I enjoy exploring possibilities, understanding problems, and turning ideas into useful digital experiences.</p>
+<div class="hero-actions"><a class="btn btn-main" href="#projects">Explore my portfolio ↗</a><a class="btn btn-ghost" href="#contact">Let's connect</a></div>
+<div class="hero-meta"><span><b>Based in</b> Nepal</span><span><b>Focus</b> Web development</span><span><b>Mindset</b> Learn · Create · Improve</span></div>
+</div>
+<div class="scene-wrap" aria-label="Animated 3D technology cube illustration">
+<div class="scene-glow"></div><div class="ring"></div><div class="ring r2"></div>
+<div class="scene"><div class="cube"><div class="face front"><span class="face-label">WEB<br>DEVELOPER</span></div><div class="face back"><span class="face-label">TECH<br>ENTHUSIAST</span></div><div class="face right"><span class="face-label">IDEA<br>DIGITAL</span></div><div class="face left"><span class="face-label">SEO<br>EXPLORER</span></div><div class="face top"><span class="face-label">IDEA<br>BUILDER</span></div><div class="face bottom"><span class="face-label">SKP</span></div><div class="cube-core">SKP</div></div></div>
+<div class="float-label label-one">✦ Ideas into action</div><div class="float-label label-two">⌘ Web & technology</div><div class="float-label label-three">01 — Curious mind</div>
+</div>
+</section>
+
+<section class="section" id="about"><div class="wrap reveal">
+<div class="eyebrow">01 / About me</div><h2 class="section-title">A learner with a builder's mindset.</h2><p class="section-intro">My journey is just getting started. I am learning web development while exploring how technology, creativity, and practical ideas can solve everyday problems.</p>
+<div class="grid2">
+<div class="card"><div class="card-icon">✳</div><h3>Who I am</h3><p>I'm Shreekrishna Pandey, a 12th-class pass-out student and an enthusiastic beginner in the world of web development. I am building my foundation step by step, learning how websites are planned, designed, developed, and improved.</p><div class="pill-row"><span class="pill">Curious learner</span><span class="pill">Web developer in progress</span><span class="pill">Creative thinker</span></div></div>
+<div class="card"><div class="card-icon">⌁</div><h3>My approach</h3><p>I believe a good project begins with understanding a real problem. I like collecting ideas, thinking through possible solutions, learning the tools required, and improving through practice and feedback.</p><div class="stats"><div class="stat"><strong>Learn</strong><span>Build strong basics</span></div><div class="stat"><strong>Create</strong><span>Turn ideas into work</span></div><div class="stat"><strong>Grow</strong><span>Improve continuously</span></div></div></div>
+</div></div></section>
+
+<section class="section" id="journey"><div class="wrap reveal">
+<div class="eyebrow">02 / My journey</div><h2 class="section-title">Where I am. Where I'm going.</h2><p class="section-intro">A simple snapshot of my learning path and the direction I am working toward.</p>
+<div class="timeline">
+<div class="step"><small>Education</small><h3>Completed Grade 12</h3><p>I have completed my 12th-class studies and am now focused on developing practical skills and exploring career opportunities.</p></div>
+<div class="step"><small>Present focus</small><h3>Learning web development</h3><p>Strengthening my understanding of HTML, CSS, JavaScript, responsive design, Git, GitHub, APIs, and how the web works.</p></div>
+<div class="step"><small>Future direction</small><h3>Build useful digital products</h3><p>My goal is to become a capable developer who can plan, build, and maintain websites and applications that help people and businesses.</p></div>
+</div></div></section>
+
+<section class="section" id="skills"><div class="wrap reveal">
+<div class="eyebrow">03 / Skills & learning</div><h2 class="section-title">My growing toolkit.</h2><p class="section-intro">I am a beginner and actively learning. This section shows the areas I am exploring—not a claim of expert-level mastery.</p>
+<div class="skillgrid">
+<div class="skill"><span class="symbol">⌘</span><strong>HTML</strong><p>Page structure and semantic markup</p></div><div class="skill"><span class="symbol">✧</span><strong>CSS</strong><p>Layouts, styling, and responsive design</p></div><div class="skill"><span class="symbol">JS</span><strong>JavaScript</strong><p>Programming and interactive features</p></div><div class="skill"><span class="symbol">⑂</span><strong>Git & GitHub</strong><p>Version control and collaboration</p></div><div class="skill"><span class="symbol">◈</span><strong>Frontend</strong><p>Learning user interfaces and UX</p></div><div class="skill"><span class="symbol">⌘</span><strong>Backend & APIs</strong><p>Exploring servers, data, and requests</p></div><div class="skill"><span class="symbol">✦</span><strong>AI tools</strong><p>Using AI to research and learn</p></div><div class="skill"><span class="symbol">◎</span><strong>Problem solving</strong><p>Breaking ideas into practical steps</p></div>
+</div></div></section>
+
+<section class="section" id="ideas"><div class="wrap reveal">
+<div class="eyebrow">04 / Idea specialist</div><h2 class="section-title">Ideas are my starting point.</h2><p class="section-intro">I enjoy looking at everyday challenges and imagining how a website, an app, or a smarter digital process could make things easier.</p>
+<div class="idea-grid">
+<div class="card idea"><span class="number">IDEA 01</span><h3>Digital growth for local shops</h3><p>Simple websites and online catalogues that help local businesses present their products and connect with customers.</p></div>
+<div class="card idea"><span class="number">IDEA 02</span><h3>Smarter content workflows</h3><p>Exploring ways digital tools and AI can help content teams organize ideas, plan work, and save time.</p></div>
+<div class="card idea"><span class="number">IDEA 03</span><h3>Useful community platforms</h3><p>Thinking about practical platforms that make helpful information easier to find and use.</p></div>
+</div></div></section>
+
+<section class="section" id="projects"><div class="wrap reveal">
+<div class="eyebrow">05 / Project experience</div><h2 class="section-title">Learning through projects.</h2><p class="section-intro">I have explored and worked on different project ideas. These editable showcase cards are starter examples—replace each with your real project name, role, screenshots, and links so visitors can see your actual work.</p>
+<div class="project-grid">
+<article class="card project"><div class="project-art"><span>WEB / 01</span></div><div class="project-body"><h3>Business website concept</h3><p>A website concept for presenting a local business, its services, products, and contact information.</p><div class="pill-row"><span class="pill">Website</span><span class="pill">Design</span></div><div class="project-note">Replace with your actual project details and live link.</div></div></article>
+<article class="card project"><div class="project-art"><span>APP / 02</span></div><div class="project-body"><h3>Productivity app concept</h3><p>An idea for a simple tool that helps people organize tasks, plan their day, and track progress.</p><div class="pill-row"><span class="pill">App idea</span><span class="pill">Problem solving</span></div><div class="project-note">Replace with your actual project details and live link.</div></div></article>
+<article class="card project"><div class="project-art"><span>MEDIA / 03</span></div><div class="project-body"><h3>Content platform concept</h3><p>A content experience concept focused on clear categories, easy navigation, and readable information.</p><div class="pill-row"><span class="pill">Web concept</span><span class="pill">Research</span></div><div class="project-note">Replace with your actual project details and live link.</div></div></article>
+</div></div></section>
+
+<section class="section" id="what-i-can-do"><div class="wrap reveal">
+<div class="eyebrow">06 / Collaboration</div><h2 class="section-title">Ways I can contribute.</h2><p class="section-intro">As I continue learning, I am interested in opportunities where I can contribute, take feedback, and grow with a team.</p>
+<div class="services">
+<div class="card service"><div class="card-icon">▤</div><h3>Website planning</h3><p>Help organize a website's purpose, pages, content, and user journey before development begins.</p></div>
+<div class="card service"><div class="card-icon">✎</div><h3>Creative ideas</h3><p>Brainstorm features, content formats, and practical digital improvements for a project.</p></div>
+<div class="card service"><div class="card-icon">⌘</div><h3>Learning & building</h3><p>Take on beginner-friendly development tasks, practice consistently, and document progress.</p></div>
+</div></div></section>
+
+<section class="section" id="contact"><div class="wrap reveal contact-grid">
+<div class="contact-copy"><div class="eyebrow">07 / Get in touch</div><h2>Have an idea?<br><span class="accent">Let's explore it.</span></h2><p>I am open to connecting with developers, creators, teams, and people with interesting ideas. If you have a project, learning opportunity, or collaboration in mind, let's talk.</p><a class="btn btn-main" href="mailto:your-email@example.com">Start a conversation ↗</a></div>
+<div class="contact-box"><div class="contact-item"><b>Name</b><span>Shreekrishna Pandey</span></div><div class="contact-item"><b>Location</b><span>Nepal</span></div><div class="contact-item"><b>Email</b><a href="mailto:shreekrishnapandey59@gmail.com"><span>shreekrishnapandey59@gmail.com</span></a></div><div class="contact-item"><b>GitHub</b><a href="https://github.com/search?q=skp+shree&type=users" target="_blank" rel="noopener"><span>SKP Shree ↗</span></a></div><div class="contact-item"><b>LinkedIn</b><a href="https://www.linkedin.com/search/results/people/?keywords=Shreekrishna%20Pandey" target="_blank" rel="noopener"><span>Shreekrishna Pandey ↗</span></a></div></div>
+<div class="message-panel">
+  <div class="eyebrow">SEND A MESSAGE</div>
+  <h3>Drop your thoughts here.</h3>
+  <p class="muted">Have a project, idea, question, or opportunity? Write a message and your email app will open with the details ready to send.</p>
+  <form id="messageForm">
+    <label for="senderName">Your name</label><input id="senderName" name="name" autocomplete="name" placeholder="Enter your name" required>
+    <label for="senderEmail">Your email</label><input id="senderEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+    <label for="messageTopic">Subject</label><input id="messageTopic" name="subject" placeholder="What would you like to discuss?" required>
+    <label for="messageBody">Your message</label><textarea id="messageBody" name="message" rows="5" placeholder="Write your message to Shreekrishna..." required></textarea>
+    <button class="btn btn-main" type="submit">Send your message ↗</button>
+    <p class="form-note" id="formNote">Messages are prepared for email. Your message is not stored on this website.</p>
+  </form>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Shreekrishna Pandey · Personal portfolio</span><span>Curiosity → Ideas → Digital experiences</span></div></footer>
+<a class="backtop" id="backtop" href="#home" aria-label="Back to top">↑</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const welcome=document.getElementById('welcomeScreen');
+document.getElementById('enterSite').addEventListener('click',()=>{welcome.classList.add('closed');document.getElementById('home').setAttribute('tabindex','-1');document.getElementById('home').focus({preventScroll:true});});
+const messageForm=document.getElementById('messageForm');
+messageForm.addEventListener('submit',event=>{
+  event.preventDefault();
+  const data=new FormData(messageForm);
+  const subject=encodeURIComponent(data.get('subject'));
+  const body=encodeURIComponent("Name: "+data.get('name')+"\\nEmail: "+data.get('email')+"\\n\\n"+data.get('message'));
+  document.getElementById('formNote').textContent="Opening your email app. Please press Send there to deliver your message.";
+  window.location.href="mailto:shreekrishnapandey59@gmail.com?subject="+subject+"&body="+body;
+});
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>links.classList.toggle('open'));
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const topButton=document.getElementById('backtop');
+window.addEventListener('scroll',()=>topButton.classList.toggle('show',window.scrollY>500),{passive:true});
+</script>
+</body>
+</html>
